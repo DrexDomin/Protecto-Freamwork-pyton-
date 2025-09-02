@@ -1,0 +1,17 @@
+import numpy as np
+import pandas as pd
+
+nombres = ("Juan", "Pedro", "Santiago", "Cristobal")
+lenguaje =(3.0, 4.0, 3.5, 3.8)
+quimica = (4.0, 4.5, 3.9, 4.7)
+sociales = (2.5, 3.9, 4.7, 2.9)
+
+df = pd.DataFrame({
+    "Nombres": nombres,
+    "Lenguaje": lenguaje,
+    "Quimica": quimica,
+    "Sociales": sociales
+})
+df["Promedio"] = df[["Lenguaje", "Quimica", "Sociales"]].mean(axis=1)
+
+display(df)
